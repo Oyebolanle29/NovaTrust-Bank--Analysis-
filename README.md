@@ -202,3 +202,6 @@ Skills: Power BI | Excel | Power Query | Business Analysis
 * Portfolio: https://vocal-lily-d16711.netlify.app/
 
 This project was developed as a banking business analysis case study for learning, analytical practice and portfolio demonstration.
+<img width="1310" height="740" alt="3fbf4caa-b8d9-46c9-985b-cb9cfa851f37" src="https://github.com/user-attachments/assets/fc973d2d-cded-4c39-b14b-98af38bac41a" />
+<img width="1311" height="737" alt="e64a3fc5-9837-43b0-9c5a-f76ddc6411d1" src="https://github.com/user-attachments/assets/c55995d4-b06f-4e87-b074-db938fb7ae2d" />
+<img width="1309" height="729" alt="c15f7d50-fe7f-415d-9e7f-001b6a8afec7" src="https://github.com/user-attachments/assets/beece1e5-8117-4c60-a151-5568f06115c7" />
